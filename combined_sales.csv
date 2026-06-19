@@ -1,0 +1,282 @@
+transaction_id,sale_date,store_id,product_id,quantity,unit_price,revenue,store_name,city,region,manager,product_name,category,subcategory,unit_cost,supplier
+TXN1001,04-03-2024,S01,P012,5,44.99,224.95,Downtown Flagship,New York,North East,James Carter,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1002,24-01-2024,S02,P011,9,79.99,719.91,Midtown Outpost,New York,NorthEast,Lisa Wong,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1003,02-02-2024,S01,P002,4,29.99,119.96,Downtown Flagship,New York,North East,James Carter,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1004,01-03-2024,S09,P004,9,599.99,5129.91,Columbus Square,Columbus,mid west,Nina Brown,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1005,19-02-2024,S05,P014,1,19.99,15.99,Boston Commons,Boston,North East,Sarah Chen,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1006,01/15/2024,S07,P006,5,8.49,42.45,Chicago West,Chicago,Midwest,Anna Patel,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1007,04-02-2024,S02,P007,2,449.99,899.98,Midtown Outpost,New York,NorthEast,Lisa Wong,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1008,20-02-2024,S05,P014,1,19.99,16.99,Boston Commons,Boston,North East,Sarah Chen,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1009,04-03-2024,S07,P002,9,29.99,269.91,Chicago West,Chicago,Midwest,Anna Patel,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1010,20-03-2024,S06,P010,4,59.99,203.97,Chicago Loop,Chicago,Midwest,Tom Harris,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1011,22-01-2024,,P014,5,19.99,99.95,,,,,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1012,28-01-2024,S02,P007,5,449.99,2137.45,Midtown Outpost,New York,NorthEast,Lisa Wong,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1013,06-02-2024,S06,P006,4,8.49,28.87,Chicago Loop,Chicago,Midwest,Tom Harris,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1014,22-03-2024,S11,P002,10,29.99,254.91,LA Flagship,Los Angeles,West,Emily Davis,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1015,24-03-2024,S04,P003,8,349.99,2659.92,Philly Central,Philadelphia,North East,David Kim,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1016,23-03-2024,S09,P004,6,599.99,2879.95,Columbus Square,Columbus,mid west,Nina Brown,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1017,08-01-2024,S01,P014,6,19.99,113.94,Downtown Flagship,New York,North East,James Carter,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1018,07-01-2024,S10,P012,6,44.99,269.94,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1019,13-02-2024,S11,P008,3,49.99,149.97,LA Flagship,Los Angeles,West,Emily Davis,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1020,24-01-2024,S09,P009,5,89.99,382.46,Columbus Square,Columbus,mid west,Nina Brown,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1021,19-02-2024,S07,P006,4,8.49,33.96,Chicago West,Chicago,Midwest,Anna Patel,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1022,03-02-2024,S01,P015,2,299.99,599.98,Downtown Flagship,New York,North East,James Carter,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1023,"Feb 8, 2024",S11,P007,10,449.99,4499.9,LA Flagship,Los Angeles,West,Emily Davis,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1024,20-02-2024,S08,P009,5,89.99,404.95,Detroit Central,Detroit,Midwest,Robert Lee,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1025,22-01-2024,S12,P002,9,29.99,215.93,SF Downtown,San Francisco,West,Michael Green,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1026,11-03-2024,S02,P005,7,12.99,90.93,Midtown Outpost,New York,NorthEast,Lisa Wong,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1027,24-01-2024,S12,P005,9,12.99,93.53,SF Downtown,San Francisco,West,Michael Green,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1028,04-03-2024,S11,P005,9,12.99,105.22,LA Flagship,Los Angeles,West,Emily Davis,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1029,12-01-2024,S03,P009,9,89.99,809.91,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1030,16-02-2024,S01,P002,6,29.99,143.95,Downtown Flagship,New York,North East,James Carter,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1031,08-02-2024,S01,P004,10,599.99,5999.9,Downtown Flagship,New York,North East,James Carter,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1032,16-03-2024,S02,P014,9,19.99,143.93,Midtown Outpost,New York,NorthEast,Lisa Wong,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1033,22-01-2024,S08,P009,3,89.99,269.97,Detroit Central,Detroit,Midwest,Robert Lee,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1034,14-03-2024,S04,P009,,89.99,305.97,Philly Central,Philadelphia,North East,David Kim,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1035,22-02-2024,S11,P006,8,8.49,61.13,LA Flagship,Los Angeles,West,Emily Davis,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1036,08-01-2024,S04,P002,6,29.99,179.94,Philly Central,Philadelphia,North East,David Kim,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1037,08-03-2024,S10,P004,1,599.99,599.99,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1038,02-03-2024,S04,P002,1,29.99,23.99,Philly Central,Philadelphia,North East,David Kim,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1039,17-01-2024,S04,P005,8,12.99,103.92,Philly Central,Philadelphia,North East,David Kim,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1040,24-01-2024,S10,P010,8,59.99,479.92,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1041,26-02-2024,S07,P004,2,599.99,1199.98,Chicago West,Chicago,Midwest,Anna Patel,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1042,12-02-2024,S07,P007,8,449.99,2879.94,Chicago West,Chicago,Midwest,Anna Patel,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1043,22-01-2024,S11,P011,2,79.99,159.98,LA Flagship,Los Angeles,West,Emily Davis,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1044,11-03-2024,S02,P004,4,599.99,2399.96,Midtown Outpost,New York,NorthEast,Lisa Wong,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1045,05-02-2024,S07,P003,5,349.99,1662.45,Chicago West,Chicago,Midwest,Anna Patel,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1046,15-01-2024,S09,P002,1,29.99,N/A,Columbus Square,Columbus,mid west,Nina Brown,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1047,03-01-2024,S04,P003,7,349.99,2327.43,Philly Central,Philadelphia,North East,David Kim,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1048,28-01-2024,S07,P001,3,1299.99,3704.97,Chicago West,Chicago,Midwest,Anna Patel,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1049,09-02-2024,S08,P005,7,12.99,77.29,Detroit Central,Detroit,Midwest,Robert Lee,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1050,22-03-2024,S12,P008,3,49.99,149.97,SF Downtown,San Francisco,West,Michael Green,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1051,02-01-2024,S10,P012,9,44.99,404.91,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1052,02-02-2024,S01,P010,8,59.99,431.93,Downtown Flagship,New York,North East,James Carter,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1053,06-03-2024,S01,P009,2,89.99,143.98,Downtown Flagship,New York,North East,James Carter,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1054,20-01-2024,S02,P011,4,79.99,303.96,Midtown Outpost,New York,NorthEast,Lisa Wong,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1055,08-03-2024,S10,P010,1,59.99,53.99,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1056,22-02-2024,S10,P010,9,59.99,539.91,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1057,22-01-2024,S12,P006,4,8.49,33.96,SF Downtown,San Francisco,West,Michael Green,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1058,22-01-2024,S11,P005,8,12.99,103.92,LA Flagship,Los Angeles,West,Emily Davis,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1059,01-01-2024,S08,P010,10,59.99,599.9,Detroit Central,Detroit,Midwest,Robert Lee,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1060,07-03-2024,S09,P005,3,12.99,38.97,Columbus Square,Columbus,mid west,Nina Brown,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1061,12-01-2024,S05,P003,8,349.99,2239.94,Boston Commons,Boston,North East,Sarah Chen,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1062,10-03-2024,S10,P014,9,19.99,179.91,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1063,10-03-2024,S11,P002,3,29.99,89.97,LA Flagship,Los Angeles,West,Emily Davis,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1064,24-01-2024,S09,P003,5,349.99,1749.95,Columbus Square,Columbus,mid west,Nina Brown,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1065,23-01-2024,S06,P004,5,599.99,2699.95,Chicago Loop,Chicago,Midwest,Tom Harris,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1066,28-02-2024,S01,P002,7,29.99,167.94,Downtown Flagship,New York,North East,James Carter,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1067,01-01-2024,S06,P014,3,19.99,50.97,Chicago Loop,Chicago,Midwest,Tom Harris,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1068,2024.03.12,S08,P009,7,89.99,566.94,Detroit Central,Detroit,Midwest,Robert Lee,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1069,03-01-2024,S12,P003,9,349.99,3149.91,SF Downtown,San Francisco,West,Michael Green,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1070,19-02-2024,S09,P003,7,349.99,2449.93,Columbus Square,Columbus,mid west,Nina Brown,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1071,12-02-2024,S01,P006,4,8.49,28.87,Downtown Flagship,New York,North East,James Carter,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1072,04-03-2024,S06,P014,9,19.99,143.93,Chicago Loop,Chicago,Midwest,Tom Harris,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1073,24-03-2024,S03,P004,3,599.99,1439.98,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1074,14-01-2024,S01,P003,6,349.99,1679.95,Downtown Flagship,New York,North East,James Carter,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1075,28-03-2024,S12,P014,4,19.99,79.96,SF Downtown,San Francisco,West,Michael Green,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1076,04-03-2024,S07,P015,1,299.99,239.99,Chicago West,Chicago,Midwest,Anna Patel,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1077,07-01-2024,S08,P006,5,8.49,33.96,Detroit Central,Detroit,Midwest,Robert Lee,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1078,08-01-2024,S01,P011,4,79.99,335.96,Downtown Flagship,New York,North East,James Carter,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1079,28-02-2024,S02,P014,5,19.99,99.95,Midtown Outpost,New York,NorthEast,Lisa Wong,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1080,13-03-2024,S11,P015,9,299.99,2699.91,LA Flagship,Los Angeles,West,Emily Davis,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1081,09-01-2024,S03,P010,5,59.99,299.95,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1082,14-03-2024,S06,P012,6,44.99,256.44,Chicago Loop,Chicago,Midwest,Tom Harris,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1083,04-03-2024,S07,P010,4,59.99,239.96,Chicago West,Chicago,Midwest,Anna Patel,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1084,14-03-2024,S01,P009,9,89.99,688.42,Downtown Flagship,New York,North East,James Carter,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1085,24-03-2024,S11,P004,6,599.99,3419.94,LA Flagship,Los Angeles,West,Emily Davis,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1086,11-03-2024,S10,P006,2,8.49,14.43,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1087,10-03-2024,S11,P007,6,449.99,2564.94,LA Flagship,Los Angeles,West,Emily Davis,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1088,18-02-2024,S03,P004,7,599.99,3569.94,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1089,24-03-2024,,P010,10,59.99,599.9,,,,,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1090,27-03-2024,S01,P005,5,12.99,64.95,Downtown Flagship,New York,North East,James Carter,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1091,20-03-2024,S11,P006,8,8.49,64.52,LA Flagship,Los Angeles,West,Emily Davis,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1092,07-03-2024,S09,P008,3,49.99,127.47,Columbus Square,Columbus,mid west,Nina Brown,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1093,17-02-2024,S11,P011,10,79.99,799.9,LA Flagship,Los Angeles,West,Emily Davis,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1094,22-01-2024,S05,P004,4,599.99,2399.96,Boston Commons,Boston,North East,Sarah Chen,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1095,08-01-2024,S08,P010,2,59.99,113.98,Detroit Central,Detroit,Midwest,Robert Lee,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1096,19-03-2024,S04,P012,7,44.99,299.18,Philly Central,Philadelphia,North East,David Kim,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1097,05-01-2024,S11,P012,1,44.99,35.99,LA Flagship,Los Angeles,West,Emily Davis,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1098,25-01-2024,S07,P004,3,599.99,1439.98,Chicago West,Chicago,Midwest,Anna Patel,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1099,15-03-2024,S01,P009,4,89.99,287.97,Downtown Flagship,New York,North East,James Carter,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1100,05-02-2024,S08,P011,9,79.99,647.92,Detroit Central,Detroit,Midwest,Robert Lee,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1101,25-02-2024,S08,P010,9,59.99,512.91,Detroit Central,Detroit,Midwest,Robert Lee,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1102,15-03-2024,S03,P012,8,44.99,341.92,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1103,27-01-2024,S11,P005,9,12.99,111.06,LA Flagship,Los Angeles,West,Emily Davis,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1104,09-01-2024,S08,P002,5,29.99,149.95,Detroit Central,Detroit,Midwest,Robert Lee,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1105,11-02-2024,S09,P002,3,29.99,89.97,Columbus Square,Columbus,mid west,Nina Brown,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1106,23-02-2024,S03,P012,4,44.99,179.96,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1107,11-02-2024,S09,P008,7,49.99,349.93,Columbus Square,Columbus,mid west,Nina Brown,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1108,13-02-2024,S10,P012,1,44.99,35.99,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1109,13-03-2024,S08,P001,6,1299.99,7799.94,Detroit Central,Detroit,Midwest,Robert Lee,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1110,28-02-2024,S07,P009,9,89.99,647.93,Chicago West,Chicago,Midwest,Anna Patel,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1111,16-01-2024,S04,P005,7,12.99,86.38,Philly Central,Philadelphia,North East,David Kim,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1112,11-02-2024,S11,P011,7,79.99,475.94,LA Flagship,Los Angeles,West,Emily Davis,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1113,05-02-2024,S10,P009,1,89.99,85.49,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1114,22-03-2024,S01,P002,7,29.99,209.93,Downtown Flagship,New York,North East,James Carter,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1115,06-02-2024,S01,P005,7,12.99,90.93,Downtown Flagship,New York,North East,James Carter,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1116,11-02-2024,S06,P014,7,19.99,139.93,Chicago Loop,Chicago,Midwest,Tom Harris,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1117,09-02-2024,S02,P008,1,49.99,42.49,Midtown Outpost,New York,NorthEast,Lisa Wong,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1118,12-01-2024,S04,P011,2,79.99,127.98,Philly Central,Philadelphia,North East,David Kim,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1119,25-01-2024,S01,P004,4,599.99,1919.97,Downtown Flagship,New York,North East,James Carter,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1120,05-03-2024,S04,P003,8,349.99,2379.93,Philly Central,Philadelphia,North East,David Kim,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1121,07-03-2024,S08,P012,100,44.99,3599.2,Detroit Central,Detroit,Midwest,Robert Lee,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1122,20-01-2024,S10,P012,2,44.99,71.98,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1123,10-01-2024,S02,P010,1,59.99,59.99,Midtown Outpost,New York,NorthEast,Lisa Wong,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1124,13-03-2024,S07,P012,4,44.99,179.96,Chicago West,Chicago,Midwest,Anna Patel,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1125,27-03-2024,S11,P004,2,599.99,1019.98,LA Flagship,Los Angeles,West,Emily Davis,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1126,28-02-2024,S11,P010,2,59.99,95.98,LA Flagship,Los Angeles,West,Emily Davis,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1127,12-01-2024,S09,P007,6,449.99,2699.94,Columbus Square,Columbus,mid west,Nina Brown,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1128,11-03-2024,S01,P015,7,299.99,1679.94,Downtown Flagship,New York,North East,James Carter,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1129,14-01-2024,S06,P011,8,79.99,543.93,Chicago Loop,Chicago,Midwest,Tom Harris,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1130,06-02-2024,S12,P009,5,89.99,404.95,SF Downtown,San Francisco,West,Michael Green,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1131,25-03-2024,S08,P008,7,49.99,279.94,Detroit Central,Detroit,Midwest,Robert Lee,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1132,09-03-2024,S06,P015,4,299.99,959.97,Chicago Loop,Chicago,Midwest,Tom Harris,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1133,15-02-2024,S04,P014,8,19.99,143.93,Philly Central,Philadelphia,North East,David Kim,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1134,13-03-2024,S06,P001,8,1299.99,8319.94,Chicago Loop,Chicago,Midwest,Tom Harris,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1135,16-01-2024,S04,P006,5,8.49,42.45,Philly Central,Philadelphia,North East,David Kim,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1136,23-03-2024,S05,P009,1,89.99,80.99,Boston Commons,Boston,North East,Sarah Chen,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1137,08-01-2024,S12,P007,8,449.99,3239.93,SF Downtown,San Francisco,West,Michael Green,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1138,23-01-2024,S08,P011,8,79.99,607.92,Detroit Central,Detroit,Midwest,Robert Lee,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1139,03-01-2024,S05,P004,7,599.99,3569.94,Boston Commons,Boston,North East,Sarah Chen,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1140,22-02-2024,S10,P006,8,8.49,61.13,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1141,14-02-2024,S12,P009,6,89.99,539.94,SF Downtown,San Francisco,West,Michael Green,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1142,09-02-2024,S05,P005,4,12.99,51.96,Boston Commons,Boston,North East,Sarah Chen,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1143,11-01-2024,S02,P012,9,44.99,323.93,Midtown Outpost,New York,NorthEast,Lisa Wong,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1144,07-01-2024,S04,P012,8,44.99,359.92,Philly Central,Philadelphia,North East,David Kim,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1145,25-03-2024,S09,P010,5,59.99,299.95,Columbus Square,Columbus,mid west,Nina Brown,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1146,10-01-2024,S04,P006,3,8.49,25.47,Philly Central,Philadelphia,North East,David Kim,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1147,18-03-2024,S03,P005,1,12.99,12.99,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1148,23-02-2024,S03,P011,8,79.99,639.92,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1149,19-01-2024,S05,P008,8,49.99,379.92,Boston Commons,Boston,North East,Sarah Chen,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1150,02-01-2024,S05,P015,8,299.99,2399.92,Boston Commons,Boston,North East,Sarah Chen,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1151,13-01-2024,S08,P002,10,29.99,254.91,Detroit Central,Detroit,Midwest,Robert Lee,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1152,05-01-2024,S03,P014,10,19.99,199.9,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1153,04-01-2024,S09,P014,7,19.99,125.94,Columbus Square,Columbus,mid west,Nina Brown,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1154,08-03-2024,S09,P007,8,449.99,3419.92,Columbus Square,Columbus,mid west,Nina Brown,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1155,14-03-2024,S05,P010,10,59.99,599.9,Boston Commons,Boston,North East,Sarah Chen,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1156,04-03-2024,S04,P011,4,79.99,,Philly Central,Philadelphia,North East,David Kim,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1157,06-01-2024,S04,P003,9,349.99,3149.91,Philly Central,Philadelphia,North East,David Kim,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1158,14-01-2024,S08,P012,10,44.99,427.41,Detroit Central,Detroit,Midwest,Robert Lee,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1159,08-01-2024,S05,P012,5,44.99,191.21,Boston Commons,Boston,North East,Sarah Chen,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1160,03-02-2024,S11,P004,5,599.99,2399.96,LA Flagship,Los Angeles,West,Emily Davis,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1161,19-03-2024,S11,P014,4,19.99,75.96,LA Flagship,Los Angeles,West,Emily Davis,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1162,08-03-2024,S11,P003,5,349.99,1399.96,LA Flagship,Los Angeles,West,Emily Davis,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1163,02-01-2024,S03,P014,5,19.99,89.95,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1164,10-03-2024,S08,P002,8,29.99,203.93,Detroit Central,Detroit,Midwest,Robert Lee,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1165,13-03-2024,S05,P009,9,89.99,769.41,Boston Commons,Boston,North East,Sarah Chen,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1166,20-01-2024,S01,P007,6,449.99,2429.95,Downtown Flagship,New York,North East,James Carter,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1167,03-01-2024,S04,P011,10,79.99,719.91,Philly Central,Philadelphia,North East,David Kim,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1168,27-03-2024,S05,P010,1,59.99,47.99,Boston Commons,Boston,North East,Sarah Chen,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1169,16-01-2024,S09,P011,8,79.99,639.92,Columbus Square,Columbus,mid west,Nina Brown,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1170,14-03-2024,S11,P015,8,299.99,2399.92,LA Flagship,Los Angeles,West,Emily Davis,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1171,14-02-2024,S06,P006,2,8.49,13.58,Chicago Loop,Chicago,Midwest,Tom Harris,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1172,14-02-2024,S12,P008,5,49.99,212.46,SF Downtown,San Francisco,West,Michael Green,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1173,02-03-2024,S08,P002,6,29.99,179.94,Detroit Central,Detroit,Midwest,Robert Lee,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1174,25-01-2024,S07,P015,9,299.99,2159.93,Chicago West,Chicago,Midwest,Anna Patel,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1175,28-03-2024,S09,P008,7,49.99,349.93,Columbus Square,Columbus,mid west,Nina Brown,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1176,12-03-2024,S10,P014,8,19.99,135.93,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1177,07-01-2024,S05,P009,3,89.99,269.97,Boston Commons,Boston,North East,Sarah Chen,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1178,16-03-2024,S02,P001,10,1299.99,10399.92,Midtown Outpost,New York,NorthEast,Lisa Wong,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1179,06-03-2024,S05,P009,1,89.99,80.99,Boston Commons,Boston,North East,Sarah Chen,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1180,08-01-2024,S02,P008,2,49.99,84.98,Midtown Outpost,New York,NorthEast,Lisa Wong,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1181,16-01-2024,S12,P005,9,12.99,99.37,SF Downtown,San Francisco,West,Michael Green,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1182,27-02-2024,S08,P008,4,49.99,189.96,Detroit Central,Detroit,Midwest,Robert Lee,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1183,13-01-2024,S04,P010,9,59.99,458.92,Philly Central,Philadelphia,North East,David Kim,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1184,09-01-2024,S07,P006,9,8.49,76.41,Chicago West,Chicago,Midwest,Anna Patel,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1185,10-01-2024,S12,P005,10,12.99,116.91,SF Downtown,San Francisco,West,Michael Green,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1186,28-02-2024,S03,P008,9,49.99,427.41,Brooklyn Hub,Brooklyn,north east,Maria Reyes,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1187,18-02-2024,S09,P007,8,449.99,3599.92,Columbus Square,Columbus,mid west,Nina Brown,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1188,23-01-2024,S04,P010,7,59.99,419.93,Philly Central,Philadelphia,North East,David Kim,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1189,02-02-2024,S06,P012,8,44.99,305.93,Chicago Loop,Chicago,Midwest,Tom Harris,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1190,13-02-2024,S11,P014,3,19.99,56.97,LA Flagship,Los Angeles,West,Emily Davis,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1191,17-01-2024,S10,P006,2,8.49,13.58,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1192,04-02-2024,S09,P008,1,49.99,42.49,Columbus Square,Columbus,mid west,Nina Brown,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1193,28-02-2024,S11,P003,2,349.99,664.98,LA Flagship,Los Angeles,West,Emily Davis,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1194,11-02-2024,S10,P012,7,44.99,267.69,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1195,28-02-2024,S11,P015,9,299.99,2564.91,LA Flagship,Los Angeles,West,Emily Davis,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1196,23-03-2024,S08,P015,9,299.99,2699.91,Detroit Central,Detroit,Midwest,Robert Lee,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1197,08-01-2024,S11,P011,5,79.99,399.95,LA Flagship,Los Angeles,West,Emily Davis,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1198,14-01-2024,S02,P014,2,19.99,37.98,Midtown Outpost,New York,NorthEast,Lisa Wong,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1199,10-03-2024,S01,P001,6,1299.99,6239.95,Downtown Flagship,New York,North East,James Carter,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1200,12-02-2024,S06,P007,3,449.99,1349.97,Chicago Loop,Chicago,Midwest,Tom Harris,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1201,19-02-2024,S11,P014,3,19.99,59.97,LA Flagship,Los Angeles,West,Emily Davis,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1202,20-01-2024,S07,P010,4,59.99,227.96,Chicago West,Chicago,Midwest,Anna Patel,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1203,08-01-2024,S08,P011,5,79.99,379.95,Detroit Central,Detroit,Midwest,Robert Lee,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1204,01-03-2024,S08,P005,9,12.99,116.91,Detroit Central,Detroit,Midwest,Robert Lee,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1205,12-02-2024,S10,P005,7,12.99,77.29,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1206,28-02-2024,S05,P004,7,599.99,3359.94,Boston Commons,Boston,North East,Sarah Chen,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1207,08-01-2024,S07,P010,6,59.99,323.95,Chicago West,Chicago,Midwest,Anna Patel,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1208,10-03-2024,S01,P015,7,299.99,2099.93,Downtown Flagship,New York,North East,James Carter,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1209,28-03-2024,S11,P014,1,19.99,17.99,LA Flagship,Los Angeles,West,Emily Davis,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1210,27-02-2024,S05,P014,4,19.99,71.96,Boston Commons,Boston,North East,Sarah Chen,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1211,08-02-2024,S11,P004,10,599.99,5999.9,LA Flagship,Los Angeles,West,Emily Davis,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1212,25-03-2024,S11,P011,3,79.99,203.97,LA Flagship,Los Angeles,West,Emily Davis,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1213,21-03-2024,S01,P005,8,12.99,103.92,Downtown Flagship,New York,North East,James Carter,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1214,24-02-2024,S03,P002,5,29.99,149.95,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1215,06-02-2024,S04,P003,9,349.99,3149.91,Philly Central,Philadelphia,North East,David Kim,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1216,09-03-2024,S03,P005,8,12.99,83.14,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1217,28-03-2024,S06,P014,2,19.99,37.98,Chicago Loop,Chicago,Midwest,Tom Harris,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1218,25-01-2024,S04,P015,7,299.99,1679.94,Philly Central,Philadelphia,North East,David Kim,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1219,12-03-2024,S02,P014,7,19.99,139.93,Midtown Outpost,New York,NorthEast,Lisa Wong,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1220,04-03-2024,S08,P006,5,8.49,38.21,Detroit Central,Detroit,Midwest,Robert Lee,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1221,12-03-2024,S02,P011,4,79.99,303.96,Midtown Outpost,New York,NorthEast,Lisa Wong,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1222,18-03-2024,S06,P010,4,59.99,203.97,Chicago Loop,Chicago,Midwest,Tom Harris,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1223,27-03-2024,S08,P012,5,44.99,191.21,Detroit Central,Detroit,Midwest,Robert Lee,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1224,05-01-2024,S01,P001,5,1299.99,6174.95,Downtown Flagship,New York,North East,James Carter,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1225,08-01-2024,S09,P003,7,349.99,2327.43,Columbus Square,Columbus,mid west,Nina Brown,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1226,24-03-2024,S12,P009,7,89.99,566.94,SF Downtown,San Francisco,West,Michael Green,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1227,05-03-2024,S07,P011,2,79.99,127.98,Chicago West,Chicago,Midwest,Anna Patel,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1228,14-03-2024,S05,P001,6,1299.99,7799.94,Boston Commons,Boston,North East,Sarah Chen,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1229,08-02-2024,S06,P002,6,29.99,161.95,Chicago Loop,Chicago,Midwest,Tom Harris,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1230,02-02-2024,S07,P005,4,12.99,51.96,Chicago West,Chicago,Midwest,Anna Patel,Notebook A4 Pack,Stationery,Paper,4.2,PaperWorld
+TXN1231,03-02-2024,S11,P004,10,599.99,5999.9,LA Flagship,Los Angeles,West,Emily Davis,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1232,08-02-2024,S03,P014,10,19.99,199.9,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1233,07-03-2024,S10,P004,4,599.99,2399.96,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1234,26-01-2024,S10,P001,5,1299.99,5199.96,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1235,18-01-2024,S05,P014,3,19.99,59.97,Boston Commons,Boston,North East,Sarah Chen,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1236,05-01-2024,S01,P006,4,8.49,30.56,Downtown Flagship,New York,North East,James Carter,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1237,06-01-2024,S05,P001,3,1299.99,3314.97,Boston Commons,Boston,North East,Sarah Chen,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1238,04-03-2024,S12,P002,8,29.99,227.92,SF Downtown,San Francisco,West,Michael Green,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1239,17-02-2024,S10,P002,8,29.99,215.93,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1240,02-03-2024,S12,P014,9,19.99,179.91,SF Downtown,San Francisco,West,Michael Green,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1241,01-03-2024,S01,P008,7,49.99,332.43,Downtown Flagship,New York,North East,James Carter,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1242,16-01-2024,S12,P008,2,49.99,99.98,SF Downtown,San Francisco,West,Michael Green,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1243,05-03-2024,S02,P003,5,349.99,1574.96,Midtown Outpost,New York,NorthEast,Lisa Wong,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1244,18-03-2024,S12,P006,7,8.49,53.49,SF Downtown,San Francisco,West,Michael Green,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1245,15-02-2024,S09,P010,7,59.99,419.93,Columbus Square,Columbus,mid west,Nina Brown,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1246,04-03-2024,S11,P011,9,79.99,611.92,LA Flagship,Los Angeles,West,Emily Davis,Coffee Maker,Appliances,Kitchen,35,HomeGoods Inc
+TXN1247,14-01-2024,S08,P004,7,599.99,4199.93,Detroit Central,Detroit,Midwest,Robert Lee,Standing Desk,Furniture,Desks,310,FurniCorp
+TXN1248,13-02-2024,S07,P012,2,44.99,89.98,Chicago West,Chicago,Midwest,Anna Patel,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1249,22-02-2024,S05,P006,3,8.49,21.65,Boston Commons,Boston,North East,Sarah Chen,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1250,03-01-2024,S02,P002,7,29.99,209.93,Midtown Outpost,New York,NorthEast,Lisa Wong,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1251,12-03-2024,S03,P009,1,89.99,80.99,Brooklyn Hub,Brooklyn,north east,Maria Reyes,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1252,11-03-2024,S11,P002,7,29.99,209.93,LA Flagship,Los Angeles,West,Emily Davis,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1253,25-03-2024,S07,P015,1,299.99,299.99,Chicago West,Chicago,Midwest,Anna Patel,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1254,12-02-2024,S02,P010,9,59.99,539.91,Midtown Outpost,New York,NorthEast,Lisa Wong,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1255,16-03-2024,S04,P015,2,299.99,599.98,Philly Central,Philadelphia,North East,David Kim,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1256,12-03-2024,S02,P014,5,19.99,89.95,Midtown Outpost,New York,NorthEast,Lisa Wong,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1257,28-02-2024,S09,P014,10,19.99,179.91,Columbus Square,Columbus,mid west,Nina Brown,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1258,18-03-2024,S01,P010,5,59.99,299.95,Downtown Flagship,New York,North East,James Carter,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1259,23-02-2024,S05,P006,6,8.49,50.94,Boston Commons,Boston,North East,Sarah Chen,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1260,19-01-2024,S11,P007,2,449.99,899.98,LA Flagship,Los Angeles,West,Emily Davis,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1261,01-03-2024,S02,P012,9,44.99,404.91,Midtown Outpost,New York,NorthEast,Lisa Wong,Whiteboard 60x90,Stationery,Office,18,PaperWorld
+TXN1262,15-02-2024,S06,P003,6,349.99,2099.94,Chicago Loop,Chicago,Midwest,Tom Harris,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1263,25-02-2024,S10,P010,2,59.99,119.98,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1264,25-01-2024,S10,P001,2,1299.99,2599.98,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1265,14-03-2024,S08,P010,8,59.99,455.92,Detroit Central,Detroit,Midwest,Robert Lee,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1266,25-01-2024,S09,P002,6,29.99,170.94,Columbus Square,Columbus,mid west,Nina Brown,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1267,22-02-2024,S11,P010,8,59.99,431.93,LA Flagship,Los Angeles,West,Emily Davis,Desk Lamp LED,Furniture,Lighting,22,LightCo
+TXN1268,02-02-2024,S04,P007,10,449.99,4499.9,Philly Central,Philadelphia,North East,David Kim,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1269,10-01-2024,S04,P014,3,19.99,47.98,Philly Central,Philadelphia,North East,David Kim,Phone Stand,Electronics,Accessories,6.5,TechSupply Co
+TXN1270,11-02-2024,S02,P001,8,1299.99,8839.93,Midtown Outpost,New York,NorthEast,Lisa Wong,Laptop Pro 15,Electronics,Computers,780,TechSupply Co
+TXN1271,05-01-2024,S07,P009,4,89.99,323.96,Chicago West,Chicago,Midwest,Anna Patel,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1272,26-03-2024,S06,P002,7,29.99,167.94,Chicago Loop,Chicago,Midwest,Tom Harris,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1273,14-01-2024,S01,P008,2,49.99,79.98,Downtown Flagship,New York,North East,James Carter,USB-C Hub,Electronics,Accessories,18,TechSupply Co
+TXN1274,14-03-2024,S10,P007,7,449.99,3149.93,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1275,01-02-2024,S06,P003,10,349.99,3324.9,Chicago Loop,Chicago,Midwest,Tom Harris,Office Chair Deluxe,Furniture,Seating,180,FurniCorp
+TXN1276,12-03-2024,S02,P007,2,449.99,899.98,Midtown Outpost,New York,NorthEast,Lisa Wong,Monitor 27inch,Electronics,Computers,230,TechSupply Co
+TXN1277,13-03-2024,S09,P002,7,29.99,167.94,Columbus Square,Columbus,mid west,Nina Brown,Wireless Mouse,electronics,Accessories,12.5,TechSupply Co
+TXN1278,11-03-2024,S04,P006,3,8.49,25.47,Philly Central,Philadelphia,North East,David Kim,Ballpoint Pens x10,Stationery,Writing,2.8,PaperWorld
+TXN1279,04-03-2024,S09,P009,4,89.99,287.97,Columbus Square,Columbus,mid west,Nina Brown,Ergonomic Keyboard,electronics,Accessories,,TechSupply Co
+TXN1280,24-02-2024,S11,P015,3,299.99,899.97,LA Flagship,Los Angeles,West,Emily Davis,Printer Laser,Electronics,Printers,155,TechSupply Co
+TXN1001,04-03-2024,S01,P012,5,44.99,224.95,Downtown Flagship,New York,North East,James Carter,Whiteboard 60x90,Stationery,Office,18,PaperWorld

@@ -1,0 +1,279 @@
+transaction_id,sale_date,store_id,product_id,quantity,unit_price,discount_pct,revenue,salesperson,qty_outlier_flag,product_name,category,subcategory,unit_price_p,unit_cost,supplier,store_name,city,region,manager,phone,opened_date,phone_invalid
+TXN1001,2024-03-04,S01,P012,5.0,44.99,0,224.95,Bob,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1002,2024-01-24,S02,P011,9.0,79.99,0,719.91,Eve,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1003,2024-02-02,S01,P002,4.0,29.99,0,119.96,Eve,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1004,2024-03-01,S09,P004,9.0,599.99,5,5129.91,Bob,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1005,2024-02-19,S05,P014,1.0,19.99,20,15.99,Grace,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1006,2024-01-15,S07,P006,5.0,8.49,0,42.45,Bob,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1007,2024-02-04,S02,P007,2.0,449.99,0,899.98,Grace,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1008,2024-02-20,S05,P014,1.0,19.99,15,16.99,Diana,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1009,2024-03-04,S07,P002,9.0,29.99,0,269.91,Grace,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1010,2024-03-20,S06,P010,4.0,59.99,15,203.97,Alice,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1012,2024-01-28,S02,P007,5.0,449.99,5,2137.45,Frank,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1013,2024-02-06,S06,P006,4.0,8.49,15,28.87,Carlos,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1014,2024-03-22,S11,P002,10.0,29.99,15,254.91,Bob,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1015,2024-03-24,S04,P003,8.0,349.99,5,2659.92,Carlos,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1016,2024-03-23,S09,P004,6.0,599.99,20,2879.95,Grace,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1017,2024-01-08,S01,P014,6.0,19.99,5,113.94,Carlos,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1018,2024-01-07,S10,P012,6.0,44.99,0,269.94,Frank,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1019,2024-02-13,S11,P008,3.0,49.99,0,149.97,Bob,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1020,2024-01-24,S09,P009,5.0,89.99,15,382.46,Eve,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1021,2024-02-19,S07,P006,4.0,8.49,0,33.96,Eve,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1022,2024-02-03,S01,P015,2.0,299.99,0,599.98,Frank,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1023,2024-02-08,S11,P007,10.0,449.99,0,4499.9,Diana,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1024,2024-02-20,S08,P009,5.0,89.99,10,404.95,Grace,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1025,2024-01-22,S12,P002,9.0,29.99,20,215.93,Carlos,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1026,2024-03-11,S02,P005,7.0,12.99,0,90.93,Diana,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1027,2024-01-24,S12,P005,9.0,12.99,20,93.53,Bob,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1028,2024-03-04,S11,P005,9.0,12.99,10,105.22,Bob,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1029,2024-01-12,S03,P009,9.0,89.99,0,809.91,Eve,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1030,2024-02-16,S01,P002,6.0,29.99,20,143.95,Grace,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1031,2024-02-08,S01,P004,10.0,599.99,0,5999.9,Alice,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1032,2024-03-16,S02,P014,9.0,19.99,20,143.93,Bob,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1033,2024-01-22,S08,P009,3.0,89.99,0,269.97,Eve,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1034,2024-03-14,S04,P009,,89.99,15,305.97,Carlos,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1035,2024-02-22,S11,P006,8.0,8.49,10,61.13,Diana,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1036,2024-01-08,S04,P002,6.0,29.99,0,179.94,Eve,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1037,2024-03-08,S10,P004,1.0,599.99,0,599.99,Frank,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1038,2024-03-02,S04,P002,1.0,29.99,20,23.99,Carlos,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1039,2024-01-17,S04,P005,8.0,12.99,0,103.92,Eve,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1040,2024-01-24,S10,P010,8.0,59.99,0,479.92,Grace,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1041,2024-02-26,S07,P004,2.0,599.99,0,1199.98,Frank,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1042,2024-02-12,S07,P007,8.0,449.99,20,2879.94,Frank,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1043,2024-01-22,S11,P011,2.0,79.99,0,159.98,Diana,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1044,2024-03-11,S02,P004,4.0,599.99,0,2399.96,Eve,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1045,2024-02-05,S07,P003,5.0,349.99,5,1662.45,Bob,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1046,2024-01-15,S09,P002,1.0,29.99,15,25.4915,Eve,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1047,2024-01-03,S04,P003,7.0,349.99,5,2327.43,Diana,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1048,2024-01-28,S07,P001,3.0,1299.99,5,3704.97,Alice,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1049,2024-02-09,S08,P005,7.0,12.99,15,77.29,Frank,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1050,2024-03-22,S12,P008,3.0,49.99,0,149.97,Carlos,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1051,2024-01-02,S10,P012,9.0,44.99,0,404.91,Frank,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1052,2024-02-02,S01,P010,8.0,59.99,10,431.93,Grace,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1053,2024-03-06,S01,P009,2.0,89.99,20,143.98,Bob,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1054,2024-01-20,S02,P011,4.0,79.99,5,303.96,Alice,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1055,2024-03-08,S10,P010,1.0,59.99,10,53.99,Alice,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1056,2024-02-22,S10,P010,9.0,59.99,0,539.91,Carlos,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1057,2024-01-22,S12,P006,4.0,8.49,0,33.96,Diana,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1058,2024-01-22,S11,P005,8.0,12.99,0,103.92,Grace,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1059,2024-01-01,S08,P010,10.0,59.99,0,599.9,Alice,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1060,2024-03-07,S09,P005,3.0,12.99,0,38.97,Alice,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1061,2024-01-12,S05,P003,8.0,349.99,20,2239.94,Eve,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1062,2024-03-10,S10,P014,9.0,19.99,0,179.91,Frank,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1063,2024-03-10,S11,P002,3.0,29.99,0,89.97,Alice,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1064,2024-01-24,S09,P003,5.0,349.99,0,1749.95,Eve,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1065,2024-01-23,S06,P004,5.0,599.99,10,2699.95,Diana,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1066,2024-02-28,S01,P002,7.0,29.99,20,167.94,Carlos,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1067,2024-01-01,S06,P014,3.0,19.99,15,50.97,Carlos,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1068,2024-03-12,S08,P009,7.0,89.99,10,566.94,Alice,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1069,2024-01-03,S12,P003,9.0,349.99,0,3149.91,Grace,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1070,2024-02-19,S09,P003,7.0,349.99,0,2449.93,Alice,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1071,2024-02-12,S01,P006,4.0,8.49,15,28.87,Bob,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1072,2024-03-04,S06,P014,9.0,19.99,20,143.93,Diana,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1073,2024-03-24,S03,P004,3.0,599.99,20,1439.98,Grace,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1074,2024-01-14,S01,P003,6.0,349.99,20,1679.95,Diana,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1075,2024-03-28,S12,P014,4.0,19.99,0,79.96,Bob,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1076,2024-03-04,S07,P015,1.0,299.99,20,239.99,Diana,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1077,2024-01-07,S08,P006,5.0,8.49,20,33.96,Grace,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1078,2024-01-08,S01,P011,4.0,79.99,0,335.96,Carlos,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1079,2024-02-28,S02,P014,5.0,19.99,0,99.95,Frank,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1080,2024-03-13,S11,P015,9.0,299.99,0,2699.91,Alice,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1081,2024-01-09,S03,P010,5.0,59.99,0,299.95,Alice,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1082,2024-03-14,S06,P012,6.0,44.99,5,256.44,Eve,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1083,2024-03-04,S07,P010,4.0,59.99,0,239.96,Alice,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1084,2024-03-14,S01,P009,9.0,89.99,15,688.42,Frank,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1085,2024-03-24,S11,P004,6.0,599.99,5,3419.94,Alice,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1086,2024-03-11,S10,P006,2.0,8.49,15,14.43,Carlos,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1087,2024-03-10,S11,P007,6.0,449.99,5,2564.94,Frank,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1088,2024-02-18,S03,P004,7.0,599.99,15,3569.94,Diana,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1090,2024-03-27,S01,P005,5.0,12.99,0,64.95,Diana,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1091,2024-03-20,S11,P006,8.0,8.49,5,64.52,Diana,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1092,2024-03-07,S09,P008,3.0,49.99,15,127.47,Alice,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1093,2024-02-17,S11,P011,10.0,79.99,0,799.9,Alice,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1094,2024-01-22,S05,P004,4.0,599.99,0,2399.96,Alice,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1095,2024-01-08,S08,P010,2.0,59.99,5,113.98,Diana,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1096,2024-03-19,S04,P012,7.0,44.99,5,299.18,Diana,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1097,2024-01-05,S11,P012,1.0,44.99,20,35.99,Grace,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1098,2024-01-25,S07,P004,3.0,599.99,20,1439.98,Frank,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1099,2024-03-15,S01,P009,4.0,89.99,20,287.97,Alice,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1100,2024-02-05,S08,P011,9.0,79.99,10,647.92,Eve,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1101,2024-02-25,S08,P010,9.0,59.99,5,512.91,Grace,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1102,2024-03-15,S03,P012,8.0,44.99,5,341.92,Carlos,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1103,2024-01-27,S11,P005,9.0,12.99,5,111.06,Frank,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1104,2024-01-09,S08,P002,5.0,29.99,0,149.95,Carlos,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1105,2024-02-11,S09,P002,3.0,29.99,0,89.97,Bob,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1106,2024-02-23,S03,P012,4.0,44.99,0,179.96,Diana,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1107,2024-02-11,S09,P008,7.0,49.99,0,349.93,Bob,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1108,2024-02-13,S10,P012,1.0,44.99,20,35.99,Grace,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1109,2024-03-13,S08,P001,6.0,1299.99,0,7799.94,Grace,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1110,2024-02-28,S07,P009,9.0,89.99,20,647.93,Eve,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1111,2024-01-16,S04,P005,7.0,12.99,5,86.38,Alice,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1112,2024-02-11,S11,P011,7.0,79.99,15,475.94,Bob,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1113,2024-02-05,S10,P009,1.0,89.99,5,85.49,Eve,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1114,2024-03-22,S01,P002,7.0,29.99,0,209.93,Grace,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1115,2024-02-06,S01,P005,7.0,12.99,0,90.93,Bob,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1116,2024-02-11,S06,P014,7.0,19.99,0,139.93,Grace,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1117,2024-02-09,S02,P008,1.0,49.99,15,42.49,Eve,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1118,2024-01-12,S04,P011,2.0,79.99,20,127.98,Frank,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1119,2024-01-25,S01,P004,4.0,599.99,20,1919.97,Alice,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1120,2024-03-05,S04,P003,8.0,349.99,15,2379.93,Alice,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1121,2024-03-07,S08,P012,100.0,44.99,20,3599.2,Carlos,True,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1122,2024-01-20,S10,P012,2.0,44.99,20,71.98,Grace,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1123,2024-01-10,S02,P010,1.0,59.99,0,59.99,Eve,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1124,2024-03-13,S07,P012,4.0,44.99,0,179.96,Eve,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1125,2024-03-27,S11,P004,2.0,599.99,15,1019.98,Grace,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1126,2024-02-28,S11,P010,2.0,59.99,20,95.98,Eve,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1127,2024-01-12,S09,P007,6.0,449.99,0,2699.94,Eve,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1128,2024-03-11,S01,P015,7.0,299.99,20,1679.94,Diana,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1129,2024-01-14,S06,P011,8.0,79.99,15,543.93,Bob,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1130,2024-02-06,S12,P009,5.0,89.99,10,404.95,Grace,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1131,2024-03-25,S08,P008,7.0,49.99,20,279.94,Frank,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1132,2024-03-09,S06,P015,4.0,299.99,20,959.97,Alice,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1133,2024-02-15,S04,P014,8.0,19.99,10,143.93,Eve,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1134,2024-03-13,S06,P001,8.0,1299.99,20,8319.94,Carlos,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1135,2024-01-16,S04,P006,5.0,8.49,0,42.45,Carlos,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1136,2024-03-23,S05,P009,1.0,89.99,10,80.99,Bob,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1137,2024-01-08,S12,P007,8.0,449.99,10,3239.93,Grace,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1138,2024-01-23,S08,P011,8.0,79.99,5,607.92,Grace,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1139,2024-01-03,S05,P004,7.0,599.99,15,3569.94,Bob,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1140,2024-02-22,S10,P006,8.0,8.49,10,61.13,Eve,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1141,2024-02-14,S12,P009,6.0,89.99,0,539.94,Frank,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1142,2024-02-09,S05,P005,4.0,12.99,0,51.96,Frank,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1143,2024-01-11,S02,P012,9.0,44.99,20,323.93,Frank,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1144,2024-01-07,S04,P012,8.0,44.99,0,359.92,Frank,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1145,2024-03-25,S09,P010,5.0,59.99,0,299.95,Grace,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1146,2024-01-10,S04,P006,3.0,8.49,0,25.47,Alice,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1147,2024-03-18,S03,P005,1.0,12.99,0,12.99,Eve,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1148,2024-02-23,S03,P011,8.0,79.99,0,639.92,Grace,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1149,2024-01-19,S05,P008,8.0,49.99,5,379.92,Carlos,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1150,2024-01-02,S05,P015,8.0,299.99,0,2399.92,Grace,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1151,2024-01-13,S08,P002,10.0,29.99,15,254.91,Frank,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1152,2024-01-05,S03,P014,10.0,19.99,0,199.9,Alice,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1153,2024-01-04,S09,P014,7.0,19.99,10,125.94,Eve,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1154,2024-03-08,S09,P007,8.0,449.99,5,3419.92,Carlos,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1155,2024-03-14,S05,P010,10.0,59.99,0,599.9,Eve,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1156,2024-03-04,S04,P011,4.0,79.99,0,319.96,Frank,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1157,2024-01-06,S04,P003,9.0,349.99,0,3149.91,Bob,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1158,2024-01-14,S08,P012,10.0,44.99,5,427.41,Carlos,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1159,2024-01-08,S05,P012,5.0,44.99,15,191.21,Grace,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1160,2024-02-03,S11,P004,5.0,599.99,20,2399.96,Grace,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1161,2024-03-19,S11,P014,4.0,19.99,5,75.96,Alice,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1162,2024-03-08,S11,P003,5.0,349.99,20,1399.96,Bob,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1163,2024-01-02,S03,P014,5.0,19.99,10,89.95,Frank,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1164,2024-03-10,S08,P002,8.0,29.99,15,203.93,Carlos,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1165,2024-03-13,S05,P009,9.0,89.99,5,769.41,Diana,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1166,2024-01-20,S01,P007,6.0,449.99,10,2429.95,Carlos,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1167,2024-01-03,S04,P011,10.0,79.99,10,719.91,Alice,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1168,2024-03-27,S05,P010,1.0,59.99,20,47.99,Grace,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1169,2024-01-16,S09,P011,8.0,79.99,0,639.92,Bob,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1170,2024-03-14,S11,P015,8.0,299.99,0,2399.92,Diana,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1171,2024-02-14,S06,P006,2.0,8.49,20,13.58,Bob,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1172,2024-02-14,S12,P008,5.0,49.99,15,212.46,Diana,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1173,2024-03-02,S08,P002,6.0,29.99,0,179.94,Carlos,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1174,2024-01-25,S07,P015,9.0,299.99,20,2159.93,Alice,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1175,2024-03-28,S09,P008,7.0,49.99,0,349.93,Bob,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1176,2024-03-12,S10,P014,8.0,19.99,15,135.93,Diana,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1177,2024-01-07,S05,P009,3.0,89.99,0,269.97,Diana,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1178,2024-03-16,S02,P001,10.0,1299.99,20,10399.92,Bob,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1179,2024-03-06,S05,P009,1.0,89.99,10,80.99,Diana,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1180,2024-01-08,S02,P008,2.0,49.99,15,84.98,Grace,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1181,2024-01-16,S12,P005,9.0,12.99,15,99.37,Carlos,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1182,2024-02-27,S08,P008,4.0,49.99,5,189.96,Eve,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1183,2024-01-13,S04,P010,9.0,59.99,15,458.92,Bob,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1184,2024-01-09,S07,P006,9.0,8.49,0,76.41,Grace,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1185,2024-01-10,S12,P005,10.0,12.99,10,116.91,Frank,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1186,2024-02-28,S03,P008,9.0,49.99,5,427.41,Carlos,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1187,2024-02-18,S09,P007,8.0,449.99,0,3599.92,Grace,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1188,2024-01-23,S04,P010,7.0,59.99,0,419.93,Grace,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1189,2024-02-02,S06,P012,8.0,44.99,15,305.93,Grace,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1190,2024-02-13,S11,P014,3.0,19.99,5,56.97,Alice,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1191,2024-01-17,S10,P006,2.0,8.49,20,13.58,Grace,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1192,2024-02-04,S09,P008,1.0,49.99,15,42.49,Bob,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1193,2024-02-28,S11,P003,2.0,349.99,5,664.98,Grace,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1194,2024-02-11,S10,P012,7.0,44.99,15,267.69,Alice,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1195,2024-02-28,S11,P015,9.0,299.99,5,2564.91,Carlos,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1196,2024-03-23,S08,P015,9.0,299.99,0,2699.91,Eve,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1197,2024-01-08,S11,P011,5.0,79.99,0,399.95,Frank,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1198,2024-01-14,S02,P014,2.0,19.99,5,37.98,Bob,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1199,2024-03-10,S01,P001,6.0,1299.99,20,6239.95,Alice,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1200,2024-02-12,S06,P007,3.0,449.99,0,1349.97,Eve,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1201,2024-02-19,S11,P014,3.0,19.99,0,59.97,Bob,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1202,2024-01-20,S07,P010,4.0,59.99,5,227.96,Eve,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1203,2024-01-08,S08,P011,5.0,79.99,5,379.95,Carlos,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1204,2024-03-01,S08,P005,9.0,12.99,0,116.91,Alice,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1205,2024-02-12,S10,P005,7.0,12.99,15,77.29,Carlos,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1206,2024-02-28,S05,P004,7.0,599.99,20,3359.94,Diana,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1207,2024-01-08,S07,P010,6.0,59.99,10,323.95,Carlos,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1208,2024-03-10,S01,P015,7.0,299.99,0,2099.93,Alice,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1209,2024-03-28,S11,P014,1.0,19.99,10,17.99,Frank,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1210,2024-02-27,S05,P014,4.0,19.99,10,71.96,Grace,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1211,2024-02-08,S11,P004,10.0,599.99,0,5999.9,Frank,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1212,2024-03-25,S11,P011,3.0,79.99,15,203.97,Alice,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1213,2024-03-21,S01,P005,8.0,12.99,0,103.92,Eve,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1214,2024-02-24,S03,P002,5.0,29.99,0,149.95,Frank,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1215,2024-02-06,S04,P003,9.0,349.99,0,3149.91,Eve,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1216,2024-03-09,S03,P005,8.0,12.99,20,83.14,Carlos,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1217,2024-03-28,S06,P014,2.0,19.99,5,37.98,Alice,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1218,2024-01-25,S04,P015,7.0,299.99,20,1679.94,Grace,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1219,2024-03-12,S02,P014,7.0,19.99,0,139.93,Carlos,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1220,2024-03-04,S08,P006,5.0,8.49,10,38.21,Diana,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1221,2024-03-12,S02,P011,4.0,79.99,5,303.96,Alice,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1222,2024-03-18,S06,P010,4.0,59.99,15,203.97,Alice,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1223,2024-03-27,S08,P012,5.0,44.99,15,191.21,Diana,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1224,2024-01-05,S01,P001,5.0,1299.99,5,6174.95,Alice,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1225,2024-01-08,S09,P003,7.0,349.99,5,2327.43,Carlos,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1226,2024-03-24,S12,P009,7.0,89.99,10,566.94,Frank,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1227,2024-03-05,S07,P011,2.0,79.99,20,127.98,Diana,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1228,2024-03-14,S05,P001,6.0,1299.99,0,7799.94,Diana,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1229,2024-02-08,S06,P002,6.0,29.99,10,161.95,Frank,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1230,2024-02-02,S07,P005,4.0,12.99,0,51.96,Grace,False,Notebook A4 Pack,Stationery,Paper,12.99,4.2,PaperWorld,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1231,2024-02-03,S11,P004,10.0,599.99,0,5999.9,Alice,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1232,2024-02-08,S03,P014,10.0,19.99,0,199.9,Alice,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1233,2024-03-07,S10,P004,4.0,599.99,0,2399.96,Grace,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1234,2024-01-26,S10,P001,5.0,1299.99,20,5199.96,Bob,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1235,2024-01-18,S05,P014,3.0,19.99,0,59.97,Frank,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1236,2024-01-05,S01,P006,4.0,8.49,10,30.56,Carlos,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1237,2024-01-06,S05,P001,3.0,1299.99,15,3314.97,Diana,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1238,2024-03-04,S12,P002,8.0,29.99,5,227.92,Grace,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1239,2024-02-17,S10,P002,8.0,29.99,10,215.93,Bob,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1240,2024-03-02,S12,P014,9.0,19.99,0,179.91,Diana,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1241,2024-03-01,S01,P008,7.0,49.99,5,332.43,Frank,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1242,2024-01-16,S12,P008,2.0,49.99,0,99.98,Carlos,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1243,2024-03-05,S02,P003,5.0,349.99,10,1574.96,Frank,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1244,2024-03-18,S12,P006,7.0,8.49,10,53.49,Eve,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,SF Downtown,San Francisco,West,Michael Green,-2071.0,08-08-2017,True
+TXN1245,2024-02-15,S09,P010,7.0,59.99,0,419.93,Grace,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1246,2024-03-04,S11,P011,9.0,79.99,15,611.92,Grace,False,Coffee Maker,Appliances,Kitchen,79.99,35.0,HomeGoods Inc,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1247,2024-01-14,S08,P004,7.0,599.99,0,4199.93,Grace,False,Standing Desk,Furniture,Desks,599.99,310.0,FurniCorp,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1248,2024-02-13,S07,P012,2.0,44.99,0,89.98,Diana,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1249,2024-02-22,S05,P006,3.0,8.49,15,21.65,Diana,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1250,2024-01-03,S02,P002,7.0,29.99,0,209.93,Frank,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1251,2024-03-12,S03,P009,1.0,89.99,10,80.99,Eve,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Brooklyn Hub,Brooklyn,North East,Maria Reyes,-1506.0,10-01-2020,True
+TXN1252,2024-03-11,S11,P002,7.0,29.99,0,209.93,Grace,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1253,2024-03-25,S07,P015,1.0,299.99,0,299.99,Eve,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1254,2024-02-12,S02,P010,9.0,59.99,0,539.91,Bob,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1255,2024-03-16,S04,P015,2.0,299.99,0,599.98,Grace,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1256,2024-03-12,S02,P014,5.0,19.99,10,89.95,Bob,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1257,2024-02-28,S09,P014,10.0,19.99,10,179.91,Frank,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1258,2024-03-18,S01,P010,5.0,59.99,0,299.95,Bob,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1259,2024-02-23,S05,P006,6.0,8.49,0,50.94,Bob,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Boston Commons,Boston,North East,Sarah Chen,-1583.0,30-04-2021,True
+TXN1260,2024-01-19,S11,P007,2.0,449.99,0,899.98,Frank,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1261,2024-03-01,S02,P012,9.0,44.99,0,404.91,Diana,False,Whiteboard 60x90,Stationery,Office,44.99,18.0,PaperWorld,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1262,2024-02-15,S06,P003,6.0,349.99,0,2099.94,Frank,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1263,2024-02-25,S10,P010,2.0,59.99,0,119.98,Bob,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1264,2024-01-25,S10,P001,2.0,1299.99,0,2599.98,Diana,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1265,2024-03-14,S08,P010,8.0,59.99,5,455.92,Carlos,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,Detroit Central,Detroit,Midwest,Robert Lee,-1570.0,01-06-2019,True
+TXN1266,2024-01-25,S09,P002,6.0,29.99,5,170.94,Alice,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1267,2024-02-22,S11,P010,8.0,59.99,10,431.93,Frank,False,Desk Lamp LED,Furniture,Lighting,59.99,22.0,LightCo,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True
+TXN1268,2024-02-02,S04,P007,10.0,449.99,0,4499.9,Alice,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1269,2024-01-10,S04,P014,3.0,19.99,20,47.98,Carlos,False,Phone Stand,Electronics,Accessories,19.99,6.5,TechSupply Co,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1270,2024-02-11,S02,P001,8.0,1299.99,15,8839.93,Diana,False,Laptop Pro 15,Electronics,Computers,1299.99,780.0,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1271,2024-01-05,S07,P009,4.0,89.99,10,323.96,Eve,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Chicago West,Chicago,Midwest,Anna Patel,,18-02-2022,True
+TXN1272,2024-03-26,S06,P002,7.0,29.99,20,167.94,Frank,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1273,2024-01-14,S01,P008,2.0,49.99,20,79.98,Carlos,False,USB-C Hub,Electronics,Accessories,49.99,18.0,TechSupply Co,Downtown Flagship,New York,North East,James Carter,-867.0,15-03-2018,True
+TXN1274,2024-03-14,S10,P007,7.0,449.99,0,3149.93,Alice,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Minneapolis Hub,Minneapolis,Midwest,Kevin Hall,-2081.0,12-12-2018,True
+TXN1275,2024-02-01,S06,P003,10.0,349.99,5,3324.9,Grace,False,Office Chair Deluxe,Furniture,Seating,349.99,180.0,FurniCorp,Chicago Loop,Chicago,Midwest,Tom Harris,-1367.0,14-09-2016,True
+TXN1276,2024-03-12,S02,P007,2.0,449.99,0,899.98,Diana,False,Monitor 27inch,Electronics,Computers,449.99,230.0,TechSupply Co,Midtown Outpost,New York,North East,Lisa Wong,-954.0,22-07-2019,True
+TXN1277,2024-03-13,S09,P002,7.0,29.99,20,167.94,Carlos,False,Wireless Mouse,Electronics,Accessories,29.99,12.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1278,2024-03-11,S04,P006,3.0,8.49,0,25.47,Eve,False,Ballpoint Pens x10,Stationery,Writing,8.49,2.8,PaperWorld,Philly Central,Philadelphia,North East,David Kim,-1078.0,05-11-2017,True
+TXN1279,2024-03-04,S09,P009,4.0,89.99,20,287.97,Carlos,False,Ergonomic Keyboard,Electronics,Accessories,89.99,86.5,TechSupply Co,Columbus Square,Columbus,Midwest,Nina Brown,-1980.0,25-08-2020,True
+TXN1280,2024-02-24,S11,P015,3.0,299.99,0,899.97,Alice,False,Printer Laser,Electronics,Printers,299.99,155.0,TechSupply Co,LA Flagship,Los Angeles,West,Emily Davis,-1865.0,20-05-2015,True

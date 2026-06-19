@@ -1,0 +1,33 @@
+-- ============================================
+-- RetailCo Power BI — DAX Measures
+-- Paste each block into Power BI Desktop:
+-- right-click clean_sales -> New measure -> paste
+-- ============================================
+
+Total Revenue =
+SUM ( clean_sales[revenue] )
+
+Total Orders =
+DISTINCTCOUNT ( clean_sales[transaction_id] )
+
+Avg Order Value =
+DIVIDE ( [Total Revenue], [Total Orders] )
+
+YTD Revenue =
+TOTALYTD ( [Total Revenue], dim_date[Date] )
+
+Gross Margin % =
+DIVIDE (
+    [Total Revenue]
+        - SUMX ( clean_sales,
+                 clean_sales[quantity] * RELATED ( products[unit_cost] ) ),
+    [Total Revenue]
+)
+
+Revenue PY =
+CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( dim_date[Date] ) )
+
+Revenue MoM % =
+VAR _curr = [Total Revenue]
+VAR _prev = CALCULATE ( [Total Revenue], DATEADD ( dim_date[Date], -1, MONTH ) )
+RETURN DIVIDE ( _curr - _prev, _prev )
